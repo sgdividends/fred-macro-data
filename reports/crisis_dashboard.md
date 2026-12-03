@@ -1,25 +1,23 @@
-# Crisis dashboard - 2026-12-02 11:56 UTC
+# Crisis dashboard - 2026-12-03 16:00 UTC
 
-**State: ALERT: fragile and a trigger is turning**
+**State: FRAGILE, no trigger yet (late-cycle risk, not a crisis)**
 
-Fragility (worst fragility block or valuation input) 2 | Trigger index (average) 0.18 (0 normal, 1 warn, 2 critical)
+Fragility (worst fragility block or valuation input) 2 | Trigger index (average) 0.15 (0 normal, 1 warn, 2 critical)
 
 Fast trigger lines (any WARN or worse flags a trigger):
 
-- St. Louis Fed stress index: -0.07 - ok
-- Chicago Fed NFCI: -0.444 - ok
-- VIX: 21.96 - ok
-- HY OAS 3m change (pp): 1.0 - WARN
+- St. Louis Fed stress index: -0.143 - ok
+- Chicago Fed NFCI: -0.407 - ok
+- VIX: 18.38 - ok
+- HY OAS 3m change (pp): 0.86 - ok
 - SLOOS C&I net tightening, change vs prior quarter (pp): 1.7 - ok
 - SLOOS credit card net tightening, change vs prior quarter (pp): -2.7 - ok
-- VIX / VIX3M (>1.0 = inverted, acute stress): 0.97 - ok
-- MOVE index (rates vol): 90.55 - ok
-
-Triggers hit: HY OAS 3m change (pp) (WARN)
+- VIX / VIX3M (>1.0 = inverted, acute stress): 0.908 - ok
+- MOVE index (rates vol): 89.43 - ok
 
 | Block | Role | Score | n |
 |---|---|---|---|
-| Credit pricing | trigger | 0.29 | 7 |
+| Credit pricing | trigger | 0.14 | 7 |
 | Household / consumer debt | fragility | 0.14 | 7 |
 | Market leverage | fragility | 0.0 | 1 |
 | Funding and liquidity | trigger | 0.0 | 2 |
@@ -36,27 +34,27 @@ Triggers hit: HY OAS 3m change (pp) (WARN)
 | SLOOS net % tightening, credit cards | 2026-10-01 | 4.0 | 4.0 | ok | 47.6 | 1996-01-01 |
 | SLOOS net % tightening C&I, large/mid firms | 2026-10-01 | 1.7 | 1.7 | ok | 53.1 | 1990-04-01 |
 | Fitch subprime auto ABS 60+ delinquency (%) | 2026-07-31 | 6.13 | 6.13 | WARN | 66.7* | 2026-01-31 |
-| Moody's Baa minus 10y (%) | 2026-11-27 | 1.56 | 1.56 | ok | 10.4 | 1986-01-02 |
-| CCC OAS (%) | 2026-11-30 | 13.71 | 13.71 | WARN | 99.3* | 2023-08-01 |
-| HY OAS (%) | 2026-11-30 | 3.6 | 3.6 | ok | 84.1* | 2023-07-24 |
-| HY OAS 3m change (pp) | 2026-11-30 | 3.6 | 1.0 | WARN | 84.1* | 2023-07-24 |
-| IG OAS (%) | 2026-11-30 | 0.96 | 0.96 | ok | 74.5* | 2023-07-24 |
+| Moody's Baa minus 10y (%) | 2026-12-01 | 1.56 | 1.56 | ok | 10.4 | 1986-01-02 |
+| CCC OAS (%) | 2026-12-01 | 13.53 | 13.53 | WARN | 99.0* | 2023-08-01 |
+| HY OAS (%) | 2026-12-01 | 3.51 | 3.51 | ok | 81.8* | 2023-07-24 |
+| HY OAS 3m change (pp) | 2026-12-01 | 3.51 | 0.86 | ok | 81.8* | 2023-07-24 |
+| IG OAS (%) | 2026-12-01 | 0.95 | 0.95 | ok | 71.6* | 2023-07-24 |
 | SLOOS credit card net tightening, change vs prior quarter (pp) | 2026-10-01 | 4.0 | -2.7 | ok | 47.6 | 1996-01-01 |
 | SLOOS C&I net tightening, change vs prior quarter (pp) | 2026-10-01 | 1.7 | 1.7 | ok | 53.1 | 1990-04-01 |
-| Chicago Fed NFCI | 2026-11-20 | -0.444 | -0.444 | ok | 44.9 | 1971-01-08 |
-| St. Louis Fed stress index | 2026-11-20 | -0.07 | -0.07 | ok | 61.2 | 1993-12-31 |
-| 10y-3m spread (pp) | 2026-11-30 | 0.61 | 0.61 | ok | 26.4 | 1982-01-04 |
-| Initial claims 4wk avg, 3m % change | 2026-11-21 | 196000.0 | -4.039 | ok | 1.8 | 1967-01-28 |
+| Chicago Fed NFCI | 2026-11-27 | -0.407 | -0.407 | ok | 48.4 | 1971-01-08 |
+| St. Louis Fed stress index | 2026-11-27 | -0.143 | -0.143 | ok | 56.2 | 1993-12-31 |
+| 10y-3m spread (pp) | 2026-12-02 | 0.74 | 0.74 | ok | 29.2 | 1982-01-04 |
+| Initial claims 4wk avg, 3m % change | 2026-11-28 | 194000.0 | -5.711 | ok | 1.3 | 1967-01-28 |
 | Sahm rule indicator | 2026-10-01 | 0.0 | 0.0 | ok | 43.8 | 1959-12-01 |
 | FINRA margin debt y/y (%) | 2026-10-01 | 1.448 | 22.4 | ok | 68.8 | 1998-01-01 |
 | Broad USD index 3m % change | 2026-11-27 | 123.988 | 4.757 | WARN | 96.3 | 2006-01-02 |
-| EM HY corporate OAS (%) | 2026-11-30 | 4.15 | 4.15 | ok | 82.3* | 2023-12-04 |
+| EM HY corporate OAS (%) | 2026-12-02 | 4.07 | 4.07 | ok | 79.8* | 2023-12-04 |
 | Nonfinancial corp equity / GDP (%) - Buffett-style, percentile only | 2026-04-01 | 255.046 | 255.046 | CRIT | 100.0 | 1947-10-01 |
 | USDJPY 3m % change (negative = yen carry unwind) | 2026-11-23 | 159.28 | 0.233 | ok | 71.3 | 1971-01-04 |
-| VIX | 2026-11-30 | 21.96 | 21.96 | ok | 72.1 | 1990-01-02 |
-| MOVE index (rates vol) | 2026-12-01 | 90.55 | 90.55 | ok | 64.6 | 2016-12-02 |
-| VIX3M (info, not scored) | 2026-11-30 | 22.63 | 22.63 | n/a | 68.0 | 2007-12-04 |
-| VIX / VIX3M (>1.0 = inverted, acute stress) | 2026-11-30 | 0.97 | 0.97 | ok | 82.8 | 2007-12-04 |
+| VIX | 2026-12-02 | 18.38 | 18.38 | ok | 54.5 | 1990-01-02 |
+| MOVE index (rates vol) | 2026-12-02 | 89.43 | 89.43 | ok | 63.7* | 2016-12-05 |
+| VIX3M (info, not scored) | 2026-12-02 | 20.25 | 20.25 | n/a | 53.3 | 2007-12-04 |
+| VIX / VIX3M (>1.0 = inverted, acute stress) | 2026-12-02 | 0.908 | 0.908 | ok | 58.3 | 2007-12-04 |
 
 * percentile covers under 10 years of history (HY/IG/CCC/EM HY from 2023, subprime auto file): not a comparison with 2008 or 2020.
 
